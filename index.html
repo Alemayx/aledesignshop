@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aledesignshop — Tienda de ropa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Aledesignshop</h1>
+      <nav class="nav">
+        <button id="cart-btn" aria-label="Ver carrito">Carrito (<span id="cart-count">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Ropa para dama y caballeros</h2>
+      <p>Calidad, estilo y comodidad — envíos a todo el país.</p>
+    </section>
+
+    <section>
+      <h3 class="section-title">Productos destacados</h3>
+      <div id="products" class="products-grid"></div>
+    </section>
+  </main>
+
+  <!-- Carrito modal -->
+  <div id="cart-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Carrito de compras">
+    <div class="modal-content">
+      <button id="close-cart" class="close-btn" aria-label="Cerrar carrito">✕</button>
+      <h3>Tu carrito</h3>
+      <div id="cart-items"></div>
+      <div class="cart-footer">
+        <div id="cart-total">Total: $0.00</div>
+        <button id="checkout-btn" class="btn primary">Procesar compra</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Aledesignshop — Hecho con ♥</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
